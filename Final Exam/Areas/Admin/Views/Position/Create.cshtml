@@ -1,0 +1,12 @@
+﻿@model CreatePositionVm
+<div>
+    <form asp-controller="Position" asp-action="Create" method="post" enctype="multipart/form-data">
+       
+        <div class="form-group">
+            <label for="Name" class="form-label">Name</label>
+            <input  asp-for=@Model.Name type="text" class="form-control" id="Name" placeholder="Enter Name">
+           <span class="text-danger" asp-validation-for="@Model.Name"></span>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</div>
